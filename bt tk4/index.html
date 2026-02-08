@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập TK4 - Tab View</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Bài tập TK4: Tạo Tab View</h2>
+        
+        <div class="tab-menu">
+            <button class="tab-link active" onclick="openTab(event, 'Tab1')">Tab 1</button>
+            <button class="tab-link" onclick="openTab(event, 'Tab2')">Tab 2</button>
+            <button class="tab-link" onclick="openTab(event, 'Tab3')">Tab 3</button>
+        </div>
+
+        <div id="Tab1" class="tab-content" style="display: block;">
+            <h3>Nội dung Tab 1</h3>
+            <p>Đây là thông tin hiển thị của thẻ Tab thứ nhất.</p>
+        </div>
+
+        <div id="Tab2" class="tab-content">
+            <h3>Nội dung Tab 2</h3>
+            <p>Nội dung của Tab thứ hai đã được hiển thị thành công.</p>
+        </div>
+
+        <div id="Tab3" class="tab-content">
+            <h3>Nội dung Tab 3</h3>
+            <p>Tab cuối cùng chứa các thông tin bổ sung khác.</p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

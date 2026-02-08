@@ -1,0 +1,48 @@
+/* Style cho Accordion TK5 */
+.accordion-container {
+    max-width: 500px;
+    margin: 50px auto;
+    font-family: Arial, sans-serif;
+}
+
+.accordion-item {
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.accordion-header {
+    background-color: #f1f1f1;
+    padding: 15px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.accordion-header:hover {
+    background-color: #e2e2e2;
+}
+
+.accordion-content {
+    max-height: 0; /* Mặc định ẩn nội dung */
+    overflow: hidden;
+    transition: max-height 0.4s ease-out; /* Tạo hiệu ứng trượt */
+    background-color: white;
+}
+
+.accordion-content p {
+    padding: 15px;
+    margin: 0;
+}
+
+/* Class active để mở rộng Accordion */
+.accordion-item.active .accordion-content {
+    max-height: 200px; /* Độ cao tối đa khi mở ra */
+}
+
+.accordion-item.active .icon {
+    transform: rotate(45deg); /* Xoay icon dấu cộng khi mở */
+}

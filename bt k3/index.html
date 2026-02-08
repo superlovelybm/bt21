@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập K3 - Kiểm tra mật khẩu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <h2>BÀI TẬP K3: ĐĂNG KÝ</h2>
+        <form id="registerForm" onsubmit="return validatePasswords(event)">
+            <div class="form-group">
+                <label for="password">Mật khẩu:</label>
+                <input type="password" id="password" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="confirmPassword">Nhập lại mật khẩu:</label>
+                <input type="password" id="confirmPassword" required>
+            </div>
+
+            <p id="errorMsg" class="error-text"></p>
+            
+            <button type="submit" class="btn-submit">Đăng ký ngay</button>
+        </form>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

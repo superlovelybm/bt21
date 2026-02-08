@@ -1,0 +1,24 @@
+.container { max-width: 600px; margin: 50px auto; font-family: sans-serif; }
+.tab-menu { display: flex; border-bottom: 2px solid #ccc; }
+.tab-link {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.tab-link:hover { background-color: #ddd; }
+.tab-link.active {
+    border-bottom: 3px solid #007bff;
+    color: #007bff;
+    font-weight: bold;
+}
+.tab-content {
+    display: none; /* Mặc định ẩn tất cả nội dung */
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-top: none;
+    animation: fadeIn 0.5s;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
